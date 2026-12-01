@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.it_mauro_hybrid.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">IT_Mauro_hybridProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">IT_Mauro_hybridProject.project.it_mauro_hybrid.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-prod870246-um-0.int-prod870246.svc.cluster.local:9000/</value>
+  <value name="clientId">EMe2671b09cfbd4dbfbefe21274ac7208b</value>
+  <value name="securityProtocol"></value>
+  <value name="additionalProperties"></value>
+</Values>
